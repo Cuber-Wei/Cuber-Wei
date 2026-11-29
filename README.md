@@ -36,9 +36,9 @@
   <!-- waka-box start -->
 #### <a href="https://gist.github.com/4a7eb433b1567bd06dc5d33eaeb5cde9" target="_blank">📊 Weekly development breakdown</a>
 ```text
-Markdown 🕓 1h38m ████████████████████████▊░░░░░ 82.8%
-CSS      🕓 12m   ███░░░░░░░░░░░░░░░░░░░░░░░░░░░ 10.4%
-Python   🕓 7m    ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░  6.7%
+Markdown 🕓 1h46m ███████████████████████████▍░░ 91.4%
+Python   🕓 7m    ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░  6.8%
+CSS      🕓 2m    ▌░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  1.7%
 Other    🕓 0s    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  0.1%
 ```
 <!-- Powered by https://github.com/YouEclipse/waka-box-go . -->
